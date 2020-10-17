@@ -1,5 +1,3 @@
-# Requirements and Specification
-
 
 <img width="400" alt="image-20201017112613558" src="https://user-images.githubusercontent.com/35529999/96331725-9c67fa00-109a-11eb-8449-833b23963313.png">
 
