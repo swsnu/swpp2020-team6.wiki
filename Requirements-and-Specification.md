@@ -535,7 +535,7 @@ Exceptions
 
 #### 1. Create Roadmap
 
-![major flow  create](https://user-images.githubusercontent.com/35529999/96331736-b86b9b80-109a-11eb-90aa-94adc167c6bf.png)
+![major view  create](https://user-images.githubusercontent.com/35529999/96332070-0b465280-109d-11eb-902c-f459f9181dd5.png)
 
 ![major flow  create-2917175](https://user-images.githubusercontent.com/35529999/96331739-bbff2280-109a-11eb-86d5-f5ffde37839b.png)
 
