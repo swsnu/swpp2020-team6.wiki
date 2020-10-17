@@ -492,7 +492,7 @@ Exceptions
 
 
 
-#### Case 15. Edit comments on *RoadmapDetail* page
+#### Case 16. Edit comments on *RoadmapDetail* page
 
 - Scenario
 
