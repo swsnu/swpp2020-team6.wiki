@@ -1,3 +1,5 @@
+[Reference (thanks a lot)](https://github.com/swsnu/swpp2019-team5/wiki/Coding-Convention-&-Git-Workflow)
+
 # Git workflow
 
 1. 해결하고자 하는 문제(기능 개발 / 버그 픽스 등등)을 이슈에 올린다
