@@ -16,6 +16,7 @@
 
 
 
+
 <img src="https://user-images.githubusercontent.com/47642084/97770746-67b77080-1b79-11eb-970c-2f13a526de9a.png" width=80%></img>
       
       
@@ -44,6 +45,7 @@
 ### Frontend Design
 
 #### Frontend Components & Containers
+The white lists are components, and the grey lists are containers. The solid lines show the rendering path.
 
 
 <img src="https://user-images.githubusercontent.com/47642084/97770564-c24fcd00-1b77-11eb-950a-6f606d98d47d.png"></img>
@@ -218,7 +220,7 @@
 
 
 #### Frontend Relations
-
+Each boxes represents the components. The dotted lines show routing path in each component , and the solid lines show the rendering path.
 
 
 <img src="https://user-images.githubusercontent.com/47642084/97770604-26729100-1b78-11eb-9125-8d13f5c1cde8.png" width=90%></img>
