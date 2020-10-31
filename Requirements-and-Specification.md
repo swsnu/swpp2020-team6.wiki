@@ -3,9 +3,17 @@
 
 ##### Document Revision History
 
-> ver 1.00  2020-10-17 : initial version
+> ver 1.0  2020-10-17 : initial version    
+> ver 1.1  2020-10-17 : sprint2 version
 
+##### Document Revision History      
 
+* Terminology:
+     - node -> task
+     - remove tag from Task(previously, Node) to avoid redundancy (Now, only Roadmap has a Tag)
+* User story:
+     - Add: Delete comments
+     - Remove: Sort by 'duplicates number' in advanced search.
 
 ## Project Abstract
 
@@ -37,7 +45,7 @@ Specifically, Rotus works best for those
 
 ## User Stories
 
-#### Case 1. Sign up
+#### Case 1. Sign up **(sprint 2-3)**
 
 - Scenario
   1. The user is on the *Home* page.
@@ -67,7 +75,7 @@ Exceptions
 
 
 
-#### Case 2. Sign in
+#### Case 2. Sign in **(sprint 2-3)**
 
 - Scenario
 
@@ -121,7 +129,7 @@ Exceptions
 
 
 
-#### Case 4. Create roadmap  (sprint 2)
+#### Case 4. Create roadmap  **(sprint 3)**
 
 - Scenario
 
@@ -131,12 +139,12 @@ Exceptions
      - The user is redirected to the *RoadmapCreate* page.
 
   3. The user can set a title and tags for the new Roadmap by typing inputs, and also set difficulty by clicking checkboxes.
-  4. The user can create sections and nodes for the Roadmap.
-     - When the user clicks the “New Section” button, the user can create a separate section for the Roadmap that can contain multiple nodes.
-     - When the user clicks the “New Node” button, the user can create a single node that contains the type(i.e. books, websites, Rotus Roadmap, etc.), URL, and description of the study material.
+  4. The user can create sections and tasks for the Roadmap.
+     - When the user clicks the “New Section” button, the user can create a separate section for the Roadmap that can contain multiple tasks.
+     - When the user clicks the “New Task” button, the user can create a single task that contains the type(i.e. books, websites, Rotus Roadmap, etc.), URL, and description of the study material.
 
-  5. The user clicks the “Confirm Node” button.
-     - A new node is created and saved for the Roadmap.
+  5. The user clicks the “Confirm Task” button.
+     - A new task is created and saved for the Roadmap.
   6. The user fills out all the required inputs and clicks the “Create Roadmap” button.
      - A new Roadmap is created.
      - The user is redirected to the *RoadmapDetail* page of the new Roadmap.
@@ -146,27 +154,27 @@ Acceptance Test
     WHEN the user clicks the “New Section” button
     THEN the user can create a separate section for the Roadmap
 
-    WHEN the user clicks the “New Node” button
-    THEN the user can create a single node for the section
+    WHEN the user clicks the “New Task” button
+    THEN the user can create a single task for the section
 
-    GIVEN the user has filled out the information for the node (Title: ‘Python tutorial’, Type: ‘Video’, Link: ‘https://www.youtube.com/watch?v=rfscVS0vtbw’, Tag: ‘Python’, Description: ‘Basic Python tutorial for beginners’)
-    WHEN the user clicks “Confirm Node” button
-    THEN a new node is created and saved for the Roadmap 
+    GIVEN the user has filled out the information for the task (Title: ‘Python tutorial’, Type: ‘Video’, Link: ‘https://www.youtube.com/watch?v=rfscVS0vtbw’, Tag: ‘Python’, Description: ‘Basic Python tutorial for beginners’)
+    WHEN the user clicks “Confirm Task” button
+    THEN a new task is created and saved for the Roadmap 
 
-    GIVEN the user has filled out the Roadmap information (Title: “Basic programming skills”, Level: “Basic”, Tags: “Python”) and created sections with proper nodes
+    GIVEN the user has filled out the Roadmap information (Title: “Basic programming skills”, Level: “Basic”, Tags: “Python”) and created sections with proper tasks 
     WHEN the user clicks “Create Roadmap” button
     THEN a new Roadmap is created
 
 Exceptions
     The user is not signed in.
     The user does not set a title, tag, difficulty for the Roadmap.
-    The user does not fill out essential fields for creating a node.
+    The user does not fill out essential fields for creating a task.
     The user tries to create a Roadmap with an empty section.
 ```
 
 
 
-#### Case 5. Delete roadmap
+#### Case 5. Delete roadmap **(sprint 3)**
 
 - Scenario
 
@@ -193,7 +201,7 @@ Exceptions
 
 
 
-#### Case 6. Edit roadmap
+#### Case 6. Edit roadmap  **(sprint 3)**
 
 - Scenario
 
@@ -219,13 +227,13 @@ Acceptance Test
 Exceptions
     The user is not signed in.
     The user does not set a title, tag, difficulty for the Roadmap.
-    The user does not fill out essential fields for a node.
+    The user does not fill out essential fields for a task.
     The user tries to confirm a Roadmap with an empty section.
 ```
 
 
 
-#### Case 7. Duplicate roadmap
+#### Case 7. Duplicate roadmap   **(sprint 3)**
 
 - Feature: Duplicate roadmap
 
@@ -266,7 +274,7 @@ Exceptions
          - Keyword Matching option: Title, Tag, Title & Tag 
 
        - Filtering option: Beginner, Intermediate, Advanced
-       - Sorting option: New, Duplicates, Pins, Likes
+       - Sorting option: New, ~~Duplicates~~, Pins, Likes
 
   3. The user checks the search option checkboxes.
 
@@ -347,7 +355,7 @@ Exceptions
 
 
 
-#### Case 11. Pin & Unpin a Roadmap
+#### Case 11. Pin & Unpin a Roadmap  **(sprint 3)**
 
 - Scenario
 
@@ -382,7 +390,7 @@ Exceptions
 
 
 
-#### Case 12. Like & Unlike a Roadmap
+#### Case 12. Like & Unlike a Roadmap  **(sprint 3)**
 
 - Scenario
 
@@ -408,13 +416,13 @@ Exceptions
 
 
 
-#### Case 13. Start & Quit studying progress on My Roadmap
+#### Case 13. Start & Quit studying progress on My Roadmap   **(sprint 3)**
 
 - Scenario
 
   1. The signed-in user is on the *RoadmapDetail* page of one of “My Roadmaps” that has not been started.
   2. The user clicks the “Start” button.
-     - The “Finished” checkbox in each Node is displayed and the “Start” button changes to “Quit” button.
+     - The “Finished” checkbox in each Task is displayed and the “Start” button changes to “Quit” button.
      - The “Progress Status” bar appears and shows how much work has been done according to the number of checked the “Finished” checkboxes. 
      - Next to the bar appears a text ‘In-progress’.
 
@@ -425,7 +433,7 @@ Exceptions
 Acceptance Test
     GIVEN the user has signed in and is on the RoadmapDetail page of one of “My Roadmaps” that has not been started,
     WHEN the user clicks the “Start” button,
-    THEN the “Progress Status” bar on top of the page and “Finished” checkbox in each Node are displayed, and the “Start” button changes to the “Quit” button.
+    THEN the “Progress Status” bar on top of the page and “Finished” checkbox in each Task are displayed, and the “Start” button changes to the “Quit” button.
 
     GIVEN the Roadmap has been started,
     WHEN the user clicks “Quit” button,
@@ -437,7 +445,7 @@ Exceptions
 
 
 
-#### Case 14. Update studying progress on My Roadmap
+#### Case 14. Update studying progress on My Roadmap  **(sprint 3)**
 
 - Scenario
 
@@ -455,7 +463,7 @@ Exceptions
 ```
 Acceptance Test
     GIVEN the user has signed in and on RoadmapDetail page of one of “My Roadmaps” that has been started,
-    WHEN the user clicks the “Finished” checkbox of the first Node,
+    WHEN the user clicks the “Finished” checkbox of the first Task,
     THEN the “Progress Status” bar is filled up.
 
     WHEN the user clicks all “Finished” checkboxes,
@@ -472,7 +480,7 @@ Exceptions
 
 
 
-#### Case 15. New comments on *RoadmapDetail* page
+#### Case 15. New comments on *RoadmapDetail* page  **(sprint 3)**
 
 - Scenario
   1. The signed-in user is on the *RoadmapDetail* page.
@@ -492,12 +500,13 @@ Exceptions
 
 
 
-#### Case 16. Edit comments on *RoadmapDetail* page
+#### Case 16. Edit comments on *RoadmapDetail* page  **(sprint 3)**
 
 - Scenario
 
   1. The signed-in user is on the *RoadmapDetail* page.
-  2. The user clicks the “Edit” button next to the comment that the user wrote.
+  2. The user clicks the “Edit” button next to the comment that the user wrote.     
+     ("Delete" button only appears for comments that the user wrote.)     
      - It displays the input field of the “Edit Comment” box and the “Confirm” button.
 
   3. The user fills out the input field and clicks the “Confirm” button.
@@ -520,6 +529,24 @@ Exceptions
 ```
 
 
+#### Case 17. Delete comments on *RoadmapDetail* page (newly added!)   **(sprint 3)**
+
+- Scenario
+
+  1. The signed-in user is on the *RoadmapDetail* page.
+  2. The user clicks the “Delete” button next to the comment that the user wrote.
+     ("Delete" button only appears for comments that the user wrote.)
+
+```
+Acceptance Test
+    GIVEN the user has signed in and is on the RoadmapDetail page,
+    WHEN the user clicks the “Delete” button next to the comment that the user wrote,
+    THEN the comment is deleted.
+    
+Exceptions
+    The user has not signed in.
+    The user has not commented on the RoadmapDetail page.
+```
 
 
 
