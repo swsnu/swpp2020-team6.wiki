@@ -6,7 +6,7 @@
 > ver 1.0  2020-10-17 : initial version    
 > ver 1.1  2020-10-17 : sprint2 version
 
-##### Document Revision History      
+##### Change     
 
 * Terminology:
      - node -> task
