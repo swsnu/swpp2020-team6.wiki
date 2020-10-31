@@ -668,5 +668,5 @@ Every API will be tested with Python Unit Test. During the test, model data will
 
 ### Acceptance & Integreation Testing
 
-We will test the user storis with Travis CI.
+We will test the user stories with Travis CI.
 
