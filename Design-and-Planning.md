@@ -45,7 +45,7 @@
 ### Frontend Design
 
 #### Frontend Components & Containers
-The white lists are components, and the grey lists are containers. The solid lines show the rendering path.
+The white lists are components, and the grey lists are containers. The dotted lines show the rendering path.
 
 
 <img src="https://user-images.githubusercontent.com/47642084/97770564-c24fcd00-1b77-11eb-950a-6f606d98d47d.png"></img>
