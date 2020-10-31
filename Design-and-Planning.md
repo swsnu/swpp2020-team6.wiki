@@ -666,7 +666,7 @@ Every components, reducers, and modules will be tested before being comitted. A 
 
 Every API will be tested with Python Unit Test. During the test, model data will be mocked. To manage the data conveniently, we are planning to utilize Django `admin` page and `superuser`. Also, we will utilize Postman and create a 'Team workspace' and save the API requests used in our project. For simplicity, we will group related features into 'collections'.
 
-### Acceptance & Integreation Testing
+### Acceptance & Integration Testing
 
 We will test the user stories with Travis CI.
 
