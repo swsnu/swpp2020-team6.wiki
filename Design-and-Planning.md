@@ -24,7 +24,7 @@
 
 
 ## View
-
+Brief view relationship is as following:
 
 
 <img width="938" alt="그림1" src="https://user-images.githubusercontent.com/35529999/96331731-ae499d00-109a-11eb-85cf-e09721f54eec.png">
