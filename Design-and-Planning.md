@@ -650,11 +650,6 @@ The implementation detail of the API should be as follows:
 > **How we plan to mitigate this risk:**   
 > In the worst case, we may have to change the design of Tag and Roadmap model partially. If this happens after multiple features using Tag and Roadmap model are implemented, this can cause a major revision. So, by studying ML algorithms in advance and discussing this issue with TAs in our sprint meetings, we are planning to fixate this feature as soon as possible. (Hopefully before sprint3 starts).    
 
-> **Risk 2:**     
-> description      
-> **How we plan to mitigate this risk:**     
-> description    
-
       
       
 ## Testing Plan
