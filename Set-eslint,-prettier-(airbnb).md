@@ -87,7 +87,7 @@ file > preferences > settings 들어가서 아래처럼 setting하기
 에러 뜨는 파일들 들어가서 crtl+s (save)    
 제대로 수정되는 것 확인되면 다른 에러뜬 파일들 들어가서 해주기!    
 (참고: 얘네가 만능이 아니라 auto fix 모든것에 대해서 다 해주진 못할수도 있음. 그러면 설명을 읽고 우리가 손으로 고쳐주자.    
-그리고 import React from 'react'없어서 문제돼서 그런거니까 이런 에러 뜨면 그 파일가서 import React from 'react' 맨 위에 추가해주기)    
+그리고 `'React' must be in scope when using JSX`같은 에러는 `import React from 'react';`없어서 문제돼서 그런거니까 이런 에러 뜨면 그 파일가서 `import React from 'react';` 맨 위에 추가해주기)    
 
 12. 다시 아래 명령어 해서 깨끗하면 완료 :)    
 `./node_modules/.bin/eslint src`
