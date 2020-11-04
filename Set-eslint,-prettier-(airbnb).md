@@ -78,7 +78,7 @@ module.exports = {
 10. 저장하면 자동 적용되게
 file > preferences > settings 들어가서 아래처럼 setting하기
 ![format on save](https://media.vlpt.us/post-images/velopert/c52ab3d0-d855-11e8-930f-2904a08c1758/image.png)
-
+![auto fix on save](![eslint svae](https://user-images.githubusercontent.com/46814676/98140799-350ad080-1f09-11eb-936e-3c87aa01bdd0.JPG))
 
 
 11. 잘 되는지 확인하기 (frontend directory에서)    
@@ -86,15 +86,15 @@ file > preferences > settings 들어가서 아래처럼 setting하기
 (이렇게 하면 frontend/src 디렉토리 하위 파일들 모두 검사해줌)    
 에러 뜨는 파일들 들어가서 crtl+s (save)    
 제대로 수정되는 것 확인되면 다른 에러뜬 파일들 들어가서 해주기!    
-(참고: 얘네가 만능이 아니라 auto fix 모든것에 대해서 다 해주진 못할수도 있음. 그러면 설명을 읽고 우리가 손으로 고쳐주자.
-그리고 import React from 'react'없어서 문제돼서 그런거니까 이런 에러 뜨면 그 파일가서 import React from 'react' 맨 위에 추가해주기)
+(참고: 얘네가 만능이 아니라 auto fix 모든것에 대해서 다 해주진 못할수도 있음. 그러면 설명을 읽고 우리가 손으로 고쳐주자.    
+그리고 import React from 'react'없어서 문제돼서 그런거니까 이런 에러 뜨면 그 파일가서 import React from 'react' 맨 위에 추가해주기)    
 
-10. 다시 아래 명령어 해서 깨끗하면 완료 :)    
+12. 다시 아래 명령어 해서 깨끗하면 완료 :)    
 `./node_modules/.bin/eslint src`
 
 
-참고한 링크) [eslint prettier integration](https://medium.com/better-programming/integrating-prettier-and-eslint-with-vs-code-1d2f6fb53bc9)
-달라진 점
-1. prettierrc.js를 따로 설정해주지 않았음.
-2. 돌려보니까 react version이 없다는 warning message나와서 아래 방식으로 해결.(add "settings" in eslitrc.js)
-[eslint-plugin-react : react version warning](https://github.com/yannickcr/eslint-plugin-react/issues/2157)
+참고한 링크) [eslint prettier integration](https://velog.io/@velopert/eslint-and-prettier-in-react)     
+달라진 점     
+1. eslint-config-airbnb 까는 대신에 그냥 yarn run eslint --init에서 설정해줬음.    
+2. 9번 작업을 package.json에서 하지 않고 따로 `.eslintrc.js`에서 했음. (둘다 상관없는데, 따로 분리하는게 우리 코드 관리 차원에서도 쉬울 것 같아서 `.eslintrc.js`에서 해줌)    
+3. 10번 단계: auto fix on save는 depricated되어서 code action on save로 변경    
