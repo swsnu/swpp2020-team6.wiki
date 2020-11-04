@@ -42,8 +42,8 @@ How to do it
    `yarn add eslint-config-prettier`
 
 
-9. `.eslintrc.js`
-
+9. `.eslintrc.js`열어서 아래 내용들 추가하고 저장하기
+   일단 내 꺼 그대로 가져왔는데  <---- 된 애들만 추가해주면 된다.
 ```
 module.exports = {
   env: {
@@ -75,7 +75,10 @@ module.exports = {
          - react/jsx-filename-extension: js 파일들에서 jsx문법 쓸 수 있게 허용해 줌.    
 
 
-10. 
+10. 저장하면 자동 적용되게
+file > preferences > settings 들어가서 아래처럼 setting하기
+![format on save](https://media.vlpt.us/post-images/velopert/c52ab3d0-d855-11e8-930f-2904a08c1758/image.png)
+
 
 
 11. 잘 되는지 확인하기 (frontend directory에서)    
@@ -83,8 +86,10 @@ module.exports = {
 (이렇게 하면 frontend/src 디렉토리 하위 파일들 모두 검사해줌)    
 에러 뜨는 파일들 들어가서 crtl+s (save)    
 제대로 수정되는 것 확인되면 다른 에러뜬 파일들 들어가서 해주기!    
+(참고: 얘네가 만능이 아니라 auto fix 모든것에 대해서 다 해주진 못할수도 있음. 그러면 설명을 읽고 우리가 손으로 고쳐주자.
+그리고 import React from 'react'없어서 문제돼서 그런거니까 이런 에러 뜨면 그 파일가서 import React from 'react' 맨 위에 추가해주기)
 
-10. 다시 아래 명령어 해보면 완료 :)    
+10. 다시 아래 명령어 해서 깨끗하면 완료 :)    
 `./node_modules/.bin/eslint src`
 
 
