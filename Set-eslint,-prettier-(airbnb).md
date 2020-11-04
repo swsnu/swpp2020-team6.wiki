@@ -13,33 +13,13 @@ How to do it
 4. yarn install
 
 5. eslint 설치    
-   `yarn add eslint –dev`    
+   `yarn add eslint --dev`    
 
 6. eslint setting을 해준다.    
-   `yarn run eslint -–init` (실습 시간때 했던 setting 그대로 사용)    
+   `yarn run eslint --init` (실습 시간때 했던 setting 그대로 사용)    
    (이 설정 단계가 끝나면 .eslintrc.js가 생성될 거다)
 
-7. `.eslintrc.js` 연다.    
-   아래 설정대로 extends, plugins, rules에다가 추가해주고 저장 (기존 꺼를 지우라는게 아니라 아래 적힌 것들을 추가!)    
-   ```
-   {    
-      env: {    
-        jest: true, // for testing    
-      },    
-  "extends": [
-      "prettier"
-  ],
-      plugins: ["prettier"], //react아마 이미 있을텐데 그 뒤에 추가해주기        
-      rules: {    
-        "react/jsx-filename-extension": [1, { "extensions": [".js"] }], // allow jsx syntax in js files    
-      }    
-    }    
-    ```
-    참고) rules: eslint에 적용할 규칙들을 적어놓은 것!    
-         앞으로 필요에 따라 eslint의 rules를 많이 변경하게 될거라 중요한 필드이므로 추가한 것들의 의미 알아야 함!    
-         - react/jsx-filename-extension: js 파일들에서 jsx문법 쓸 수 있게 허용해 줌.    
-
-8. frontend 디렉토리에다가 `.prettierrc.json`만들어주기
+7. frontend 디렉토리에다가 `.prettierrc.json`만들어주기
 ```
 {
   "singleQuote": false,
@@ -58,29 +38,47 @@ How to do it
 - 객체나 배열을 작성 할 때, 원소 혹은 key-value 의 맨 뒤에있는 것에도 쉼표를 붙입니다.    
 - 한 줄이 80칸이 넘지 않도록 합니다.    
 
-9. 충돌방지: eslint-config-prettier 적용하기    
+8. 충돌방지: eslint-config-prettier 적용하기    
    `yarn add eslint-config-prettier`
 
-10. eslintrc.js에 반영해주기    
+
+9. `.eslintrc.js`
+
 ```
-{
-  //...
-  "extends": [
-      "prettier"
+module.exports = {
+  env: {
+    browser: true,
+    es2021: true,
+    node: true,
+    jest: true, <----
+  },
+  extends: [
+     "plugin:react/recommended", 
+     "airbnb", 
+     "prettier", <---- 
   ],
-}
+  parserOptions: {
+    ecmaFeatures: {
+      jsx: true,
+    },
+    ecmaVersion: 12,
+    sourceType: "module",
+  },
+  plugins: ["react"],
+  rules: {
+    "react/jsx-filename-extension": [1, { extensions: [".js"] }],  <----
+  },
+};
 ```
+    참고) rules: eslint에 적용할 규칙들을 적어놓은 것!    
+         앞으로 필요에 따라 eslint의 rules를 많이 변경하게 될거라 중요한 필드이므로 추가한 것들의 의미 알아야 함!    
+         - react/jsx-filename-extension: js 파일들에서 jsx문법 쓸 수 있게 허용해 줌.    
 
-10. settings.json열어서 아래처럼 수정하고 저장    
-   settings.js가 안 보이면 아래 링크 참고    
-   (나도 안 보여서 view> command palette > Open Workspace Settings(JSON) 하니까 settigns.json 생성됐다.)    
-   `{    
-       "editor.formatOnSave": true,    
-    }`    
 
-[settings.js가 안 보여요](https://stackoverflow.com/questions/55434687/vscode-settings-json-is-missing#:~:text=json%20.,settings%20and%20make%20some%20changes.&text=Just%20press%20CTRL%20%2B%20SHIFT%20%2B%20P,the%20file%20in%20your%20workspace.)    
-    
-9. 잘 되는지 확인하기 (frontend directory에서)    
+10. 
+
+
+11. 잘 되는지 확인하기 (frontend directory에서)    
 `./node_modules/.bin/eslint src`    
 (이렇게 하면 frontend/src 디렉토리 하위 파일들 모두 검사해줌)    
 에러 뜨는 파일들 들어가서 crtl+s (save)    
