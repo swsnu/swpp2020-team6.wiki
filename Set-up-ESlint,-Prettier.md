@@ -14,7 +14,8 @@ How to do it
    `npm I –D eslint-config-prettier eslint-plugin-prettier prettier`    
 7. `.eslintrc.js` 연다.    
    아래 설정대로 extends, plugins, rules에다가 추가해주고 저장 (기존 꺼를 지우라는게 아니라 아래 적힌 것들을 추가!)    
-   `{    
+   ```
+   {    
       env: {    
         jest: true, //for testing    
       },    
@@ -31,8 +32,8 @@ How to do it
         "prettier/prettier": "error",    
         "react/jsx-filename-extension": [1, { "extensions": [".js"] }], // allow jsx syntax in js files    
       }    
-    }`    
- 
+    }    
+    ```
     참고) rules: eslint에 적용할 규칙들을 적어놓은 것!    
          앞으로 필요에 따라 eslint의 rules를 많이 변경하게 될거라 중요한 필드이므로 추가한 것들의 의미 알아야 함!    
          - prettier/prettier: "error"로 설정함으로써 show Prettier errors as errors.    
