@@ -1,5 +1,5 @@
 
-### string concatination
+### string concatenation
 - correct: 
   ```
   const name = `${firstName} Sohn`;
