@@ -9,7 +9,7 @@
    1. `yarn add node-sass@4.14.1`
       - 그냥 yarn add node-sass 하면 5.0.0 버전이 설치 되는데 최신버전은 오류가 있어서 안 돌아감.
    2. css 파일 대신 .scss 파일을 만들어준다.
-   3. 안에 내용 채워 넣으면 끝.
+   3. 안에 내용 채워 넣으면 끝. (만들고 import 하는거 잊지 말기)
 
 * CSS Reference
 
